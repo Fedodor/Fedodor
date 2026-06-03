@@ -52,9 +52,3 @@ A single-page portfolio site built to present my projects, skills and resume.
 ## Languages
 
 Russian: native · English: B2 · Spanish: B1 · Catalan: A2
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fedodor&layout=compact" alt="Most used languages on GitHub" />
-</p>
