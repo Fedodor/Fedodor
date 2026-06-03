@@ -42,13 +42,6 @@ A single-page portfolio site built to present my projects, skills and resume.
 
 **Stack:** React, Vite, Tailwind CSS, Framer Motion, Vitest.
 
-## What I'm improving now
-
-- Writing cleaner README files and project documentation
-- Adding tests and CI to the projects that do not have them yet
-- Making my older learning projects easier to review
-- Improving English technical communication
-
 ## Languages
 
 Russian: native · English: B2 · Spanish: B1 · Catalan: A2
