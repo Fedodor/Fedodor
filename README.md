@@ -1,37 +1,38 @@
-### Hi there 👋
-### My name is Fedor, I am a Python developer.
-<!--
-**Fedodor/Fedodor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I’m Fedor Sokolov
 
-Here are some ideas to get you started:
+I’m a Python Backend Developer focused on building REST APIs, async services, Telegram bots, and database-driven web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Main stack
 
-### :hammer_and_wrench: Languages and Tools :
-<ul>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="50" height="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original-wordmark.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"  width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" width="50" height="50"/>
-</ul>
+* Python, Django, Django REST Framework, FastAPI
+* PostgreSQL, MySQL, SQLAlchemy, Alembic
+* Docker, Nginx, GitHub Actions
+* Pytest, Unittest
+* JavaScript, React, HTML, CSS, Bootstrap, Tailwind CSS
+
+## What I’m working on
+
+I’m currently studying Software Development and improving my backend engineering skills through practical projects. I enjoy building systems that combine clean API design, reliable data models, automation, tests, and simple deployment workflows.
+
+## Featured projects
+
+### Relocation Rental Radar
+
+A bilingual Telegram bot for people relocating to Spain. It monitors rental listings, filters noise, detects red flags, and sends Telegram alerts.
+Stack: Python, aiogram, PostgreSQL, SQLAlchemy, Alembic, Docker, Redis, Ollama, Pytest.
+
+### Foodgram
+
+A full-stack recipe platform where users can publish recipes, subscribe to authors, save favorites, generate shopping lists, and use a REST API.
+Stack: Python, Django REST Framework, PostgreSQL, Docker, Nginx, React.
+
+### API Reviews
+
+A team-built REST API for reviews and comments with JWT authentication, role-based permissions, and API-first design.
+Stack: Python, Django REST Framework, JWT, Pytest.
+
+## Contact
+
+* GitHub: github.com/Fedodor
+* LinkedIn: linkedin.com/in/fedor-sokolov-704b54272
+* Email: [fsokolof@gmail.com](mailto:fsokolof@gmail.com)
