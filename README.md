@@ -1,47 +1,25 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&text=Fedor%20Sokolov&fontAlign=50&fontAlignY=38&desc=Python%20Backend%20Developer%20%7C%20Django%20%7C%20FastAPI%20%7C%20PostgreSQL&descAlignY=58&animation=fadeIn" alt="Fedor Sokolov - Python Backend Developer" />
-</p>
+# Fedor Sokolov
 
-<p align="center">
-  <a href="mailto:fsokolof@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/fedor-sokolov-704b54272/">LinkedIn</a> ·
-  <a href="https://github.com/Fedodor">GitHub</a>
-</p>
+**Python backend developer** · FastAPI · Django · PostgreSQL
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,mysql,docker,nginx,githubactions,git,js,html,css,bootstrap,react,vite" alt="Python, Django, FastAPI, PostgreSQL, MySQL, Docker, Nginx, GitHub Actions, Git, JavaScript, HTML, CSS, Bootstrap, React, Vite" />
-</p>
+I build services that turn raw data into decisions people can check. My recent work includes finding the source behind an answer, ranking recommendations and matching renters with homes in Spain.
 
-## Hi, I'm Fedor
+[Email](mailto:fsokolof@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fedor-sokolov-704b54272/)
 
-I'm a Python backend developer focused on APIs, relational databases, async bots and deployment basics.
+## Selected work
 
-Most of my recent work is around Django/FastAPI, PostgreSQL/MySQL, Docker, GitHub Actions and automated tests. I like backend tasks where the system has to collect data, clean it up, store it properly and send something useful to the user.
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| **NEXUS** | Search across project notes, combine keyword and vector rankings, and trace answers to sources. | [Architecture and search evaluation](https://github.com/Fedodor/Fedodor/tree/main/projects/nexus) |
+| **Rental Radar** | Normalize Spanish rental listings, filter duplicates and send bilingual alerts with async Python and PostgreSQL. | [Source and setup](https://github.com/Fedodor/tg_bot_idealista) |
+| **Dota Build Advisor** | Combine a Rust ranking service with a FastAPI backend and explain how sample size affects the recommendations. | [Demo and design decisions](https://github.com/Fedodor/Fedodor/tree/main/projects/dota-build-advisor) |
+| **Smart Draft Assistant** | Process live game events locally, explain rankings and test whether a model is ready to ship. | [Source and model evaluation](https://github.com/Fedodor/Draft#model-quality) |
 
-I'm currently studying Software Development and building small projects to get better at production-style backend work: database models, migrations, API design, tests, logging and simple deployment workflows.
+## Django APIs
 
-## Projects I would start with
-
-### [Relocation Rental Radar](https://github.com/Fedodor/tg_bot_idealista)
-A Telegram bot for people relocating to Spain. It stores rental listings, filters them by user preferences, detects possible red flags and sends bilingual alerts.
-
-**Stack:** Python, aiogram, PostgreSQL, SQLAlchemy, Alembic, Docker, Redis, Ollama, pytest.
-
-### [Foodgram](https://github.com/Fedodor/foodgram-project-react)
-A recipe platform with user accounts, subscriptions, favorites, shopping lists and a REST API.
-
-**Stack:** Python, Django REST Framework, PostgreSQL, Docker, Nginx, Djoser, React.
-
-### [API Reviews](https://github.com/Fedodor/api_reviews)
-A team-built REST API for reviews and comments with JWT authentication and role-based permissions.
-
-**Stack:** Python, Django REST Framework, JWT, pytest.
-
-### [Personal Portfolio](https://github.com/Fedodor/MyPersonalPage)
-A single-page portfolio site built to present my projects, skills and resume.
-
-**Stack:** React, Vite, Tailwind CSS, Framer Motion, Vitest.
+- [Foodgram](https://github.com/Fedodor/foodgram-project-react) aggregates ingredients across recipes into a downloadable shopping list.
+- [API Reviews](https://github.com/Fedodor/api_reviews) is a team project. My work focused on API design, authentication and permissions for authors, moderators and administrators.
 
 ## Languages
 
-Russian: native · English: B2 · Spanish: B1 · Catalan: A2
+Russian (native) · English (B2) · Spanish (B1) · Catalan (A2)
