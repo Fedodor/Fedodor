@@ -1,4 +1,6 @@
-# Fedor Sokolov
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&text=Fedor%20Sokolov&fontAlign=50&fontAlignY=38&desc=Python%20Backend%20Developer%20%7C%20Django%20%7C%20FastAPI%20%7C%20PostgreSQL&descAlignY=58&animation=fadeIn" alt="Fedor Sokolov - Python Backend Developer" />
+</p>
 
 **Python backend developer** · FastAPI · Django · PostgreSQL
 
