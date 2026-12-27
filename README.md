@@ -13,7 +13,7 @@ I build services that turn raw data into decisions people can check. My recent w
 | **NEXUS** | Search across project notes, combine keyword and vector rankings, and trace answers to sources. | [Architecture and search evaluation](https://github.com/Fedodor/Fedodor/tree/main/projects/nexus) |
 | **Rental Radar** | Normalize Spanish rental listings, filter duplicates and send bilingual alerts with async Python and PostgreSQL. | [Try the FastAPI demo](https://github.com/Fedodor/tg_bot_idealista#explore-the-fastapi-endpoints) |
 | **Dota Build Advisor** | Combine a Rust ranking service with a FastAPI backend and explain how sample size affects the recommendations. | [Demo and design decisions](https://github.com/Fedodor/Fedodor/tree/main/projects/dota-build-advisor) |
-| **Smart Draft Assistant** | Process live game events locally, explain rankings and test whether a model is ready to ship. | [Source and model evaluation](https://github.com/Fedodor/Draft#model-quality) |
+| **Smart Draft Assistant** | Process live game events locally, explain rankings and test whether a model is ready to ship. | [Source](https://github.com/Fedodor/Draft) · [Screenshots and timing](https://github.com/Fedodor/Fedodor/tree/main/projects/smart-draft) |
 
 ## Django APIs
 
