@@ -1,5 +1,12 @@
 # Smart Draft Assistant
 
+![Rust](https://img.shields.io/badge/Rust-A13D12?style=flat-square&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-27576A?style=flat-square&logo=tauri&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+
 [Source code](https://github.com/Fedodor/Draft) · [Windows test run](https://github.com/Fedodor/Draft/actions/runs/52188593697) · [Timing data](latency.json)
 
 A desktop companion that reads a live Dota 2 draft, ranks the available heroes and explains its choices. The main window shows the factors behind each suggestion. A compact overlay keeps the shortlist visible while the player picks.

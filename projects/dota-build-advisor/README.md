@@ -1,8 +1,13 @@
 # Dota Build Advisor
 
-A web app for choosing a hero, planning a build and understanding how much match data supports a recommendation.
+![FastAPI](https://img.shields.io/badge/FastAPI-007E71?style=flat-square&logo=fastapi&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-A13D12?style=flat-square&logo=rust&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1767B8?style=flat-square&logo=docker&logoColor=white)
 
-**FastAPI · Rust / Axum · SQLite · React · TypeScript · Docker Compose**
+A web app for choosing a hero, planning a build and understanding how much match data supports a recommendation.
 
 ![Walkthrough of the draft, three ranked suggestions, a build and the matchup table](demo.gif)
 

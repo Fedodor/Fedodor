@@ -1,8 +1,14 @@
 # NEXUS
 
+![FastAPI](https://img.shields.io/badge/FastAPI-007E71?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-27576A?style=flat-square&logo=tauri&logoColor=white)
+
 A personal workspace for developers who want to find the decision behind a task. It brings notes, projects and Git context together and answers questions with links back to indexed sources.
 
-**Single-user alpha** · FastAPI · PostgreSQL / pgvector · SQLite · React · TypeScript · Tauri
+**Single-user alpha** · SQLite for local experiments · pgvector for vector search
 
 ![NEXUS overview showing three sample projects and their upcoming tasks](workspace.png)
 
