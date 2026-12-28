@@ -22,6 +22,8 @@ I build services that turn raw data into decisions people can check. My recent w
 - [Foodgram](https://github.com/Fedodor/foodgram-project-react) aggregates ingredients across recipes into a downloadable shopping list.
 - [API Reviews](https://github.com/Fedodor/api_reviews) is a team project. My work focused on API design, authentication and permissions for authors, moderators and administrators.
 
+[Browse coursework and early projects](https://github.com/Fedodor/Fedodor/tree/main/coursework)
+
 ## Languages
 
 Russian (native) · English (B2) · Spanish (B1) · Catalan (A2)
